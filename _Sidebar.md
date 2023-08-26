@@ -2,8 +2,6 @@
 # 2023
 [First Page](First-Page)
 
-[85 Signs](85-Signs)
-
 [Inclusivity Additions](Inclusivity-Additions)
 
 [ABC 123](ABC-123)
