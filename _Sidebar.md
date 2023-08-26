@@ -30,7 +30,7 @@
 
 [\[DESIGN\] Help, About, Study Wrong](Help-About-Wrong)
 
-[Grip Icons](Grip-Icons)
+[\[DESIGN\] Grip Icons](Grip-Icons)
 
 [\[DESIGN\] Logo](Logo)
 
