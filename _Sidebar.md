@@ -67,6 +67,8 @@
 
 [Sign Synonyms](Sign-Synonyms)
 
+[Splash Page](Splash-Page)
+
 [TGS Deployed](TGS-Deployed)
 
 [TGS Demo October 2020](App-Demo-Oct-2020)
