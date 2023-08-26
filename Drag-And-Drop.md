@@ -9,3 +9,4 @@
 - folder should be transparent so we can see what we're doing. 
 - We should see the folder moving, not the grip icon
 - fix issue where placeholder text and actual text were both showing by hiding placeholder text
+- lists should not wiggle while the folders or lists are being dragged and dropped
