@@ -2,6 +2,8 @@ This wiki is a timeline & release log for [TRAIN GO SORRY](www.train-go-sorry.co
 
 The side menu is ordered descending by date (most recent at top). Most of the content in each file was written on the date at the top of the file.
 
+Pages that say DESIGN usually include images. Pages that say DEMO include a video demo of the app. Pages that say ABOUT are usually outlining details and information about the origin/creation of the app. Other pages are feature updates and other milestones and info.
+
 Have fun on your ASL/TGS journey! 😄
 
 <br>

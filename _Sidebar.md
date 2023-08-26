@@ -11,28 +11,28 @@
 [Definition Fix](Definition-Fix)
 
 # 2022
-[Dark Mode](Dark-Mode)
+[\[DESIGN\] Dark Mode](Dark-Mode)
 
 [Spacing Controls](Spacing-Controls)
 
 [Upgrade 12 + Accessibility](Upgrade-12-Accessibility)
 
 # 2021
-[Retrospective + Demo](Senior-Project-PPT)
+[\[DEMO\] Retrospective + Demo](Senior-Project-PPT)
 
-[NCWIT TGS Presentation](NCWIT-TGS-PPT)
+[\[DEMO\] NCWIT TGS Presentation](NCWIT-TGS-PPT)
 
-[Update Help Pages](Update-Help-Pages)
+[\[DESIGN\] Update Help Pages](Update-Help-Pages)
 
 [Link To Video](Link-To-Video)
 
 [Share, Delete, 200](Share-Delete-200)
 
-[Help, About, Study Wrong](Help-About-Wrong)
+[\[DESIGN\] Help, About, Study Wrong](Help-About-Wrong)
 
 [Grip Icons](Grip-Icons)
 
-[Logo](Logo)
+[\[DESIGN\] Logo](Logo)
 
 [Percent Shift](Percent-Shift)
 
@@ -44,19 +44,19 @@
 
 [Starring](Starring)
 
-[firestore](Firestore)
+[Firestore](Firestore)
 
-[Developer Drawings](Developer-Drawings)
+[\[DESIGN\] Developer Drawings](Developer-Drawings)
 
 [Virtual Scroll](Virtual-Scroll)
 
-[Did You Mean](Did-You-Mean)
+[\[DESIGN\] Did You Mean](Did-You-Mean)
 
 [Definitions](Definitions)
 
 [542 Videos](542-videos)
 
-[Detail Chips](Detail-Chips)
+[\[DESIGN\] Detail Chips](Detail-Chips)
 
 [Account Stuff](Account-Stuff)
 
@@ -65,7 +65,7 @@
 [320 Vides](320-videos)
 
 # 2020	
-[TGS Demo November 2020](TGS-Demo-Nov-2020)
+[\[DEMO\] TGS Demo November 2020](TGS-Demo-Nov-2020)
 
 [NCWIT Collegiate Award Finalist](NCWIT-Collegiate-Award-Finalist)
 
@@ -73,35 +73,35 @@
 
 [Sign Synonyms](Sign-Synonyms)
 
-[Splash Page](Splash-Page)
+[\[DESIGN\] Splash Page](Splash-Page)
 
 [TGS Deployed](TGS-Deployed)
 
-[TGS Demo October 2020](App-Demo-Oct-2020)
+[\[DEMO\] TGS Demo October 2020](App-Demo-Oct-2020)
 
-[Design Norms](Design-Norms)
+[\[ABOUT\] Design Norms](Design-Norms)
 
-[Why Not Open Source Videos](Why-Not-Open-Source-Vids)
+[\[ABOUT\] Why Not Open Source Videos](Why-Not-Open-Source-Vids)
 
-[In-Progress Screenshots 10.8.2020](In-Progress-Screenshots-10.8.2020)
+[\[DESIGN\] In-Progress Screenshots 10.8.2020](In-Progress-Screenshots-10.8.2020)
 
 [Project Proposal 2 - Oct](Project-Proposal-oct2020)
 
-[Workflow & Contributions](Workflow-Contributions)
+[\[ABOUT\] Workflow & Contributions](Workflow-Contributions)
 
-[Technical Stuff](Technical-Stuff)
+[\[ABOUT\] Technical Stuff](Technical-Stuff)
 
-[Impact](Impact)
+[\[ABOUT\] Impact](Impact)
 
-[Interesting Considarations And Innovation](Interesting-Considarations-And-Innovation)
+[\[ABOUT\] Interesting Considarations And Innovation](Interesting-Considarations-And-Innovation)
 
-[Project Description](Project-Description)
+[\[ABOUT\] Project Description](Project-Description)
 
 [Project Proposal 1 - Sept 2020](Project-Proposal-sept2020)
 
 [36 Signs!](36-Signs)
 
-[First TGS Wireframes](First-TGS-Wireframes)
+[\[DESIGN\] First TGS Wireframes](First-TGS-Wireframes)
 
 [Mini Dictionary Tool](Mini-Dictionary-Tool)
 
