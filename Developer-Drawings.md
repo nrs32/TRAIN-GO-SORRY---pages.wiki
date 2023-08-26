@@ -8,3 +8,6 @@ I also picked and chose what things to include in the drawings. Like Jason was w
 
 And Daniel had text on his sweatshirt but I wanted to draw the hoodie strings instead even though the hoodie strings were actually white and his sweatshirt was dark gray, I made the hoodie strings dark
 And I made other drawing decisions as well, but I really like how these turned out and I just think it's so interesting how drawing works.
+
+![image](https://github.com/nrs32/TRAIN-GO-SORRY---pages/assets/38587739/495e5789-1df6-461d-b1cc-d78f5eb4b716)
+
