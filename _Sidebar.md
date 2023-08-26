@@ -12,6 +12,10 @@
 [Upgrade 12 + Accessibility](Upgrade-12-Accessibility)
 
 # 2021
+[Retrospective + Demo](Senior-Project-PPT)
+
+[NCWIT TGS Presentation](NCWIT-TGS-PPT)
+
 [Update Help Pages](Update-Help-Pages)
 
 [Link To Video](Link-To-Video)
