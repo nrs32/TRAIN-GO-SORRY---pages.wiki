@@ -1,4 +1,5 @@
 # App Demo!
 ## November 2020
-This demo video is silent:
-https://youtu.be/P22DwU0jg0I
+
+A demo of TGS as it is right now!
+https://youtu.be/-YLlv5NKzK4
