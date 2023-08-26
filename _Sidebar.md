@@ -1,22 +1,40 @@
 # [Overview](About)
 
 # 2020	
-[Idea](Idea)
+[NCWIT Collegiate Award Finalist](NCWIT-Collegiate-Award-Finalist)
 
-[Mini Dictionary Tool](Mini-Dictionary-Tool)
+[Multi Select](Multi-Select)
 
-[First TGS Wireframes](First-TGS-Wireframes)
+[Sign Synonyms](Sign-Synonyms)
 
-[36 Signs!](36-Signs)
+[TGS Deployed](TGS-Deployed)
 
-[Project Description](Project-Description)
+[App Demo October 2020](App-Demo-Oct-2020)
 
-[Interesting Considarations And Innovation](Interesting-Considarations-And-Innovation)
-  
-[Impact](Impact)
+[Design Norms](Design-Norms)
 
-[Technical Stuff](Technical-Stuff)
+[Why Not Open Source Videos](Why-Not-Open-Source-Vids)
+
+[In-Progress Screenshots 10.8.2020](In-Progress-Screenshots-10.8.2020)
+
+[Project Proposal 2 - Oct](Project-Proposal-oct2020)
 
 [Workflow & Contributions](Workflow-Contributions)
 
-[Non-Fuctional Pages](Non-Functional-Pages)
+[Technical Stuff](Technical-Stuff)
+
+[Impact](Impact)
+
+[Interesting Considarations And Innovation](Interesting-Considarations-And-Innovation)
+
+[Project Description](Project-Description)
+
+[Project Proposal 1 - Sept 2020](Project-Proposal-sept2020)
+
+[36 Signs!](36-Signs)
+
+[First TGS Wireframes](First-TGS-Wireframes)
+
+[Mini Dictionary Tool](Mini-Dictionary-Tool)
+
+[Idea](Idea)

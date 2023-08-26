@@ -1,0 +1,7 @@
+# Why Not Open-Source Videos?
+## October 2020
+Why aren't we using open-source videos? Well, the open-source videos of ASL vocabulary we have found online are often signed amatuely or incorrectly, and the platforms the videos are stored on prevent us from hiding the video title which then interferes with studying. Therefore, we have decided to record our own videos so that we can ensure accuracy and have greater control over the content and how it is displayed.
+
+Problems with open source videos: For example, some videos are signed incorrectly, correctly but copyrighted, or videos exist as compilations so that videos contain numerous words per video (like a video showing how to sign numerous sports), which is not what we are looking for. 
+
+Finally, most open-source videos use platforms like YouTube, but this is problematic because there are limitations on how YouTube video players can be customized when embedded. In particular, the title of the video can not be hidden, which would defeat the purpose of guessing the sign used in the video. There are also unnecessary controls, like the volume button, which can not be removed from YouTube players but should not be available to our users because none of the videos have audio. YouTube videos also end with suggestions for more videos to watch, which we do not want at the end of each video.
