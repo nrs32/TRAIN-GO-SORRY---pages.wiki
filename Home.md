@@ -8,3 +8,5 @@ Have fun on your ASL/TGS journey! 😄
 
 <br>
 <sup>Contact <b>studyASLteam@gmail.com</b> for TGS questions, bugs, comments, missing or incorrect signs/definitions, etc.</sup>
+
+![image](https://github.com/nrs32/TRAIN-GO-SORRY---pages/assets/38587739/85a60c6e-9a63-4dd5-9909-090c562046a7)
