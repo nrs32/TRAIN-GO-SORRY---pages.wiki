@@ -1,5 +1,22 @@
 # [Overview](About)
-[2020](https://github.com/nrs32/TRAIN-GO-SORRY---pages/wiki/Update-2020.5.15)
 
+# 2020	
+[Idea](Idea)
 
+[Mini Dictionary Tool](Mini-Dictionary-Tool)
+
+[First TGS Wireframes](First-TGS-Wireframes)
+
+[36 Signs!](36-Signs)
+
+[Project Description](Project-Description)
+
+[Interesting Considarations And Innovation](Interesting-Considarations-And-Innovation)
   
+[Impact](Impact)
+
+[Technical Stuff](Technical-Stuff)
+
+[Workflow & Contributions](Workflow-Contributions)
+
+[Non-Fuctional Pages](Non-Functional-Pages)

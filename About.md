@@ -1,6 +1,6 @@
 This wiki is a timeline & release log for [TRAIN GO SORRY](www.train-go-sorry.com) (TGS) including details about the creation and development process, timeline, and milestones of TGS.
 
-Each file in this wiki is titled as "Update yyyy.mm.d" (Dates as year.month.day)
+The side menu is ordered by date. Most of the content in each file was written on the date at the top of the file.
 
 Have fun on your ASL/TGS journey! 😄
 
