@@ -1,4 +1,4 @@
-# [Overview](About)
+# [Overview](Home)
 # 2023
 [First Page](First-Page)
 
@@ -15,8 +15,9 @@
 
 [Upgrade 12 + Accessibility](Upgrade-12-Accessibility)
 
-# 2021
-[\[DEMO\] Retrospective + Demo](Senior-Project-PPT)
+# 2021 (Cont.)
+
+### [\[DEMO\] Retrospective + Demo](Senior-Project-PPT)
 
 [\[DEMO\] NCWIT TGS Presentation](NCWIT-TGS-PPT)
 
@@ -34,6 +35,8 @@
 
 [Percent Shift](Percent-Shift)
 
+### Lots of User Feedback:
+
 [User Feedback Wrap Up](User-Feedback-Wrap-Up)
 
 [Help Page Feedback](Help-Page-User-Feedback)
@@ -50,6 +53,7 @@
 
 [User Testing](User-Testing)
 
+# 2021
 [Drag And Drop](Drag-And-Drop)
 
 [Misc Bug Fixes](Misc-Bug-Fixes-2021)
@@ -91,6 +95,8 @@
 
 [\[DEMO\] TGS Demo October 2020](App-Demo-Oct-2020)
 
+### Lots of About stuff:
+
 [\[ABOUT\] Design Norms](Design-Norms)
 
 [\[ABOUT\] Why Not Open Source Videos](Why-Not-Open-Source-Vids)
@@ -113,7 +119,7 @@
 
 [36 Signs!](36-Signs)
 
-[\[DESIGN\] First TGS Wireframes](First-TGS-Wireframes)
+#### [\[DESIGN\] First TGS Wireframes](First-TGS-Wireframes)
 
 [Mini Dictionary Tool](Mini-Dictionary-Tool)
 
