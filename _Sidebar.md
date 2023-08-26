@@ -24,7 +24,7 @@
 
 [\[DESIGN\] Update Help Pages](Update-Help-Pages)
 
-[Link To Video](Link-To-Video)
+[\[DESIGN\] Link To Video](Link-To-Video)
 
 [Share, Delete, 200](Share-Delete-200)
 
