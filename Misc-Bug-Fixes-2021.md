@@ -21,5 +21,5 @@
 - Per some user suggestions, show a snackbar on login and logout
 - fix the bug where you can enter the `view-lists` or `create-list/new/0` URLs while not logged in and then close out of the redirect modals and still remain on the non-functional page. Instead, when a user is not allowed to access those pages, they will automatically be redirected to the splash-page and then given the warning. 
 - right when starting up you can click out of the login and access a nonfunctional view-lists page (since you aren't logged in) -- this should no longer happen
--clicking 'remember me' and refreshing causes view-lists to fail every time, and even after you try logging in without refreshing the page it fails -- this should no longer happen
+- clicking 'remember me' and refreshing causes view-lists to fail every time, and even after you try logging in without refreshing the page it fails -- this should no longer happen
 - logging out, and logging back in occasionally works weird (djk45 has empty folders presumably from djk44 which i logged out of) -- this should no longer happen
