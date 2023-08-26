@@ -1,4 +1,4 @@
-# Virtual Scroll
+# Starring
 ## March 2021
 
 - User can star words on the create-list page. Changes to whether a sign is starred should save even if that was the only change made while editing the list. Changes to whether a sign is starred should not cause the list being created to scroll back up to the top.
