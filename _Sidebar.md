@@ -1,5 +1,19 @@
 # [Overview](About)
 # 2021
+[Help, About, Study Wrong](Help-About-Wrong)
+
+[Grip Icons](Grip-Icons)
+
+[Percent Shift](Percent-Shift)
+
+[Drag And Drop](Drag-And-Drop)
+
+[Misc Bug Fixes](Misc-Bug-Fixes-2021)
+
+[Starring](Starring)
+
+[firestore](Firestore)
+
 [Developer Drawings](Developer-Drawings)
 
 [Virtual Scroll](Virtual-Scroll)
