@@ -18,3 +18,12 @@
 ![CREATE_dark](https://github.com/nrs32/TRAIN-GO-SORRY---pages/assets/38587739/059a0ec4-77d2-4fc5-8aff-be210106d9a3)
 ![DICTIONARY_dark](https://github.com/nrs32/TRAIN-GO-SORRY---pages/assets/38587739/47bf3153-ffaa-4718-9ced-d7ebbd7503e1)
 
+- Comparisons:
+![image](https://github.com/nrs32/TRAIN-GO-SORRY---pages/assets/38587739/5ae3f34d-e776-40db-be96-411da36dd2c4)
+![image](https://github.com/nrs32/TRAIN-GO-SORRY---pages/assets/38587739/48da4ed9-8b0a-496c-a10b-ff1bdb041b29)
+![image](https://github.com/nrs32/TRAIN-GO-SORRY---pages/assets/38587739/c715c756-4d21-4dcb-8ca8-36d4213dafc7)
+![image](https://github.com/nrs32/TRAIN-GO-SORRY---pages/assets/38587739/668a42d2-89cd-4faf-b457-bc598bdef1a0)
+![image](https://github.com/nrs32/TRAIN-GO-SORRY---pages/assets/38587739/aa4721cc-c8b0-4368-99f3-542ff3a961be)
+![image](https://github.com/nrs32/TRAIN-GO-SORRY---pages/assets/38587739/dd5269a3-dd0f-47f3-a9c4-843389641bb8)
+![image](https://github.com/nrs32/TRAIN-GO-SORRY---pages/assets/38587739/15d06cf8-02fd-4f11-9238-41b43d0848de)
+![image](https://github.com/nrs32/TRAIN-GO-SORRY---pages/assets/38587739/1bde4363-7f2e-41ce-b77d-0c4385c6dae2)
