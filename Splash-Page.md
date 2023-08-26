@@ -1,7 +1,12 @@
 # Splash Page!
 ## October 2020
 
-- Create the splash page using cool css stuff. Everything is css except the drawings:
+Create the splash page using cool scss stuff. Everything is scss except the drawings.
+
+I drew these by taking photos of my hands and using those to create hand outlines and then determining what lines made sense to convey the motion of the sign.
+
+I created the circles on the SplashPage using a div with a `border-radius` set to 50% and a background gradient to create the stripes. I use `z-index` on different sections for the circles to appear to change color across sections when really there are two circles overlapping. The squiggles are text decoration underlines with a really big font size. I have to figure out how to fix the one under the main TRAIN GO SORRY header. The rest of the page is created using divs with borders and box-shadows and other normal scss stuff.
+
 ![TRAIN_labeled](https://github.com/nrs32/TRAIN-GO-SORRY---pages/assets/38587739/b1e4bf2d-cefe-4228-b0a5-1c1fe7272c9d)
 ![GO_labeled](https://github.com/nrs32/TRAIN-GO-SORRY---pages/assets/38587739/9da9d365-c8f8-4a5d-9c16-6776bebbd659)
 ![SORRY_labeled](https://github.com/nrs32/TRAIN-GO-SORRY---pages/assets/38587739/a3c9657e-6bd1-4793-864b-8f73794cf7e2)
