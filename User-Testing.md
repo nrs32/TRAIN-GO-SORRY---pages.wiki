@@ -137,3 +137,4 @@ Please try again by guessing the correct answer on the study page.
 Please choose "Skip & Come Back"
 ![image](https://github.com/nrs32/TRAIN-GO-SORRY---pages/assets/38587739/4947867d-24b8-47d3-8123-ebece8d54e66)
 ![image](https://github.com/nrs32/TRAIN-GO-SORRY---pages/assets/38587739/9bfc9a41-af9c-490d-a48e-f70f4eb7d9d3)
+Please choose "Reveal Answer"
