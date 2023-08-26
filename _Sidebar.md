@@ -1,6 +1,6 @@
 # [Overview](About)
 # 2021
-[Developer Drawings](Developer-Drawings) // Draw them March 2021
+[Developer Drawings](Developer-Drawings)
 
 [Virtual Scroll][Virtual-Scroll]
 
