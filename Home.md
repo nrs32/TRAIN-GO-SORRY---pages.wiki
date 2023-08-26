@@ -7,5 +7,4 @@ Pages that say DESIGN usually include images. Pages that say DEMO include a vide
 Have fun on your ASL/TGS journey! 😄
 
 <br>
-<br>
 <sup>Contact <b>studyASLteam@gmail.com</b> for TGS questions, bugs, comments, missing or incorrect signs/definitions, etc.</sup>
