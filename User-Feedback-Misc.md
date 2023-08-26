@@ -7,8 +7,11 @@
 ![image](https://github.com/nrs32/TRAIN-GO-SORRY---pages/assets/38587739/3688f990-3f51-4cf3-823a-0ba5c165e032)
 Open the app and create an account...
 ![image](https://github.com/nrs32/TRAIN-GO-SORRY---pages/assets/38587739/545de182-7ad1-4746-9c1b-08e0627b67df)
+
 For Create Account: 
+
 ![image](https://github.com/nrs32/TRAIN-GO-SORRY---pages/assets/38587739/b92a20a7-882a-4229-a9a8-1ddad124b02e)
+
 Log out of the app
 ![image](https://github.com/nrs32/TRAIN-GO-SORRY---pages/assets/38587739/dd0b35ac-07bf-4b90-823a-d2ae4e55a92b)
 ![image](https://github.com/nrs32/TRAIN-GO-SORRY---pages/assets/38587739/00f9a3ee-9364-4481-bd12-bc618a71a389)
