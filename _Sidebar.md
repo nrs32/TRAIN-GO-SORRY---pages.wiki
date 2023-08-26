@@ -36,6 +36,16 @@
 
 [Percent Shift](Percent-Shift)
 
+[Study Page Feedback](Study-Page-Feedback)
+
+[View List Feedback](View-List-Feedback)
+
+[Create List Feedback](Create-List-Feedback)
+
+[Search Dictionary Feedback](Search-Dictionary-Feedback)
+
+[User Feedback Misc](User-Feedback-Misc)
+
 [User Testing](User-Testing)
 
 [Drag And Drop](Drag-And-Drop)

@@ -1,3 +1,6 @@
+# Study Page User Feedback
+## March 2021
+
 You should now be on the study page. If not, go to the "View Lists" page and select you list and choose to study it.
 Please choose to "study everything" not "study only starred words." When you do this, you should see a video of a sign.
 ![image](https://github.com/nrs32/TRAIN-GO-SORRY---pages/assets/38587739/05dfc918-d56f-42b0-a42d-aa13d1133839)
