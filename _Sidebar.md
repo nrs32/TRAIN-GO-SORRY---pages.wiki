@@ -11,6 +11,8 @@
 
 [Upgrade 12 + Accessibility](Upgrade-12-Accessibility)
 
+[Update Help Pages](Update-Help-Pages)
+
 # 2021
 [Link To Video](Link-To-Video)
 
