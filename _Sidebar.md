@@ -36,6 +36,8 @@
 
 [Percent Shift](Percent-Shift)
 
+[Help Page Feedback](Help-Page-User-Feedback)
+
 [Study Page Feedback](Study-Page-Feedback)
 
 [View List Feedback](View-List-Feedback)
