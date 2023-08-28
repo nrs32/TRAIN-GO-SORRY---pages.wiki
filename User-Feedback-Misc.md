@@ -1,7 +1,7 @@
 # User Feedback Misc
 ## March 2021
 
-- Feedback! Here is a survey we provided to test users and their feedback:
+- Feedback! Here is a survey we provided to test users and their feedback, its broken down by page in the side menu starting with these misc questions:
 ![image](https://github.com/nrs32/TRAIN-GO-SORRY---pages/assets/38587739/408147c0-24fe-409c-a96a-932059bf64b4)
 ![image](https://github.com/nrs32/TRAIN-GO-SORRY---pages/assets/38587739/4351f0d9-7ccd-4f96-a856-1933825a149c)
 ![image](https://github.com/nrs32/TRAIN-GO-SORRY---pages/assets/38587739/3688f990-3f51-4cf3-823a-0ba5c165e032)
