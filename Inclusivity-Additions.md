@@ -7,6 +7,6 @@ I also recorded variations for PARENTS which is a compound sign of MOM + DAD. It
 
 I also added how to sign years because they're different than the numbers, and I wanted some older years to demonstrate, and then I was doing to do 1998-2023. So for the older years, I just wanted some random ones so people can get the idea, so I picked dates that have significant milestones in Deaf history like Gallaudet being established and ADA laws and I was happy about that. Along with their definitions being "The year xxxx." I'm going to add facts about the Deaf events that happened in those years, which I think is cool.
 
-Also add years and more examples of ages.
+And more examples of ages.
 
 We have about 2,215 words in our dictionary!
