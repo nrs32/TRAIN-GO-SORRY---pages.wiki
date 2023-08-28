@@ -17,4 +17,4 @@
 - Add alts to images
 - Improve link text for datamuse link
 - Add aria-labels to ion-checkboxes; video search bar; ion-progress-bars on study page
-- Add aria-labels to study page ion-inputionic 
+- Add aria-labels to study page ion-input 
