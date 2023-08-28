@@ -25,4 +25,4 @@
 - add link to GitHub Wiki with GitHub logo (visible dark/light mode) in the About Us modal
 - adjust use of ion-label with inputs to address new ion warnings/standards
 - adjust ion toasts to use iconName property instead of custom HTML and remove local icon svgs we don't use
-- disable picture in picture because it interferes with the copy video button and seems unlikely to be useful
+- disable picture in picture because it interferes with the copy video button and seems unlikely to be useful for a 3 second video
