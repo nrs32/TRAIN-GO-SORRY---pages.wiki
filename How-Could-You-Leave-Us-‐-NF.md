@@ -1,7 +1,7 @@
 # How Could You Leave Us - NF
 ## April 2023
 
-Yeeeeeah, this isn't TRAIN GO SORRY related, but it is ASL related and I worked really hard on it, so here it is. 
+Yeeeeeah, this isn't TRAIN GO SORRY related, but it is ASL related and I worked really hard on it (+ ASL ethos), so here it is. 
 
 I recorded this American Sign Language cover of How Could You Leave Us by NF over the weekend. I first translated this song in 2017 and finally recorded a cover.
 
