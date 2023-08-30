@@ -7,6 +7,7 @@
 - migrate ts from 4 to 5
 - other dependency updates
 - Fix 9 critical, 35 high, 12 moderate, and 1 low vulnerability
+- Improve authentication security
 
 **View List Improvements**
 - Increase the click area for the buttons in the button pane for lists so buttons are easier to click/tap
@@ -26,3 +27,5 @@
 - adjust use of ion-label with inputs to address new ion warnings/standards
 - adjust ion toasts to use iconName property instead of custom HTML and remove local icon svgs we don't use
 - disable picture in picture because it interferes with the copy video button and seems unlikely to be useful for a 3 second video
+- adjust remember me functionality which was working inconsistently
+- The profile page can be accessed without a password, but updating the email or password, and deleting the account, will all require the current password to be entered
