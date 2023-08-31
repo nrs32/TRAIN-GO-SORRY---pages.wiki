@@ -2,7 +2,7 @@
 ## April 2021
 
 # Vision, Overview, and Design Norms
-TRAIN GO SORRY [^1] (TGS) is a free, receptive American Sign Language (ASL) study tool. The purpose of this tool is to provide ASL students with a way to test their ability to recognize signs and improve their receptive skills.
+TRAIN GO SORRY<sup>[**1**](#titleFootnote)</sup> <a name="backTitle"></a> (TGS) is a free, receptive American Sign Language (ASL) study tool. The purpose of this tool is to provide ASL students with a way to test their ability to recognize signs and improve their receptive skills.
 
 We provide a web-based platform for ASL students to build lists of ASL signs they wish to study from a dictionary of sign videos we provide. A student can choose to study one or more lists at a time. While studying, TGS will show a random video from the list(s) of words the student chose to study. The student must identify the sign in the video by inputting the name of the sign in GLOSS. ASL GLOSS is a written approximation of ASL where each sign has a designated label (written in all caps) along with other notes about how something is to be signed. 
 
@@ -15,7 +15,8 @@ This allows students to test their ability to recognize signs and allows them to
 
 (TGS should improve studying for students without taking away from the language or harming their learning success. This app should not be offensive or detrimental to Deaf culture, and should help users engage with the D/deaf community.)
 
-**Aesthetic Norm** - “Good designs will have it all—aesthetic pleasure, art, creativity—and at the same time be usable, workable, and enjoyable.” [^2]
+**Aesthetic Norm** - “Good designs will have it all—aesthetic pleasure, art, creativity—and at the same time be usable, workable, and enjoyable.”<sup>[**2**](#designNormFootnote)</sup><a name="backDesignNorm"></a>
+
 
 (TGS was designed with the express goal of being pleasing to the eye as well as fitting in with design conventions across other modern websites. Overall, aesthetics was taken into consideration from before the first line of code was written all the way through the end of the work.)
 
@@ -24,7 +25,8 @@ This allows students to test their ability to recognize signs and allows them to
 (Signs show in TGS should be accurate, match their labels, and include relevant details (such as “this sign is considared signed english”) so that users are not misled or confused about a sign’s meaning or uses. We are also transparent about the data we have to get from users and what we do with it.)
 
 # Background / Research Review
-There are many American Sign Language (ASL) dictionaries and study tools that allow a user to look up a word and see its sign [^3], but there are limited tools for users to identify a sign from a video. This is problematic for learners because any person learning a new language must be able to communicate both expressively and receptively. This means that people must be able to speak/sign the language (expressive), in addition to understanding others when they speak/sign the language (receptive). ASL dictionaries provide videos with the name of the sign already visible, so users are not able to guess what is being signed in order to practice their receptive skills. Without proper receptive learning tools, it is more difficult for a person to learn on their own. 
+There are many American Sign Language (ASL) dictionaries and study tools that allow a user to look up a word and see its sign<sup>[**3**](#otherStudyTools)</sup><a name="backOtherTools"></a>
+, but there are limited tools for users to identify a sign from a video. This is problematic for learners because any person learning a new language must be able to communicate both expressively and receptively. This means that people must be able to speak/sign the language (expressive), in addition to understanding others when they speak/sign the language (receptive). ASL dictionaries provide videos with the name of the sign already visible, so users are not able to guess what is being signed in order to practice their receptive skills. Without proper receptive learning tools, it is more difficult for a person to learn on their own. 
 
 For example, imagine yourself waving to someone. When you do this, you see the back of your hand waving on the right (or left) side of you. Now imagine someone else waving to you. This time you see the palm of their hand waving on the left (or right) side of you. When you are signing in ASL, you see a different view of your hands (palm-orientation) and the left and right sides of your view (visual-spatial plane) are flipped compared to watching someone else sign. For this reason, understanding what someone else is signing can be confusing.
 
@@ -138,9 +140,8 @@ Some of the sources we used for development include:
 
 ------------------------------------------------------------------------
 
-[^1] **About The Title:** We chose to title our app using a name that would resonate with users. TRAIN GO SORRY is one of the first American Sign Language (ASL) idioms that ASL students learn. It is very popular with students and represents the fun of learning ASL and it is also a milestone in becoming a more advanced signer, which we hope our app will help with. So this title fits the app because of its relation to learning, while also promoting the credibility of the tool because only a person with strong knowledge of ASL would choose such a title.
+<a name="titleFootnote">1</a>: **About The Title:** We chose to title our app using a name that would resonate with users. TRAIN GO SORRY is one of the first American Sign Language (ASL) idioms that ASL students learn. It is very popular with students and represents the fun of learning ASL and it is also a milestone in becoming a more advanced signer, which we hope our app will help with. So this title fits the app because of its relation to learning, while also promoting the credibility of the tool because only a person with strong knowledge of ASL would choose such a title. [go back to where you left off](#backTitle)
 
+<a name="designNormFootnote">2</a>: Derek C. Schuurman, “Shaping a Digital World: Faith, Culture and Computer Technology,” in *Shaping a Digital World: Faith, Culture and Computer Technology* (Westmont: InterVarsity Press, 2015), p. 89. [go back to where you left off](#backDesignNorm)
 
-[^2] Derek C. Schuurman, “Shaping a Digital World: Faith, Culture and Computer Technology,” in *Shaping a Digital World: Faith, Culture and Computer Technology* (Westmont: InterVarsity Press, 2015), p. 89.
-
-[^3] Signing Savvy is an ASL dictionary that allows users to create and study word lists by getting a random video of a word in that list, but Signing Savvy falls short in three main ways. First, users can not try again or skip a word while studying, and they can not see their overall progress or success. Second, users can not make their own lists or input guesses unless they buy a membership. Third, users can only study one list at a time, but cumulative study is crucial to learning.
+<a name="otherStudyTools">3</a>: Signing Savvy is an ASL dictionary that allows users to create and study word lists by getting a random video of a word in that list, but Signing Savvy falls short in three main ways. First, users can not try again or skip a word while studying, and they can not see their overall progress or success. Second, users can not make their own lists or input guesses unless they buy a membership. Third, users can only study one list at a time, but cumulative study is crucial to learning. [go back to where you left off](#backOtherTools)
