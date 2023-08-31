@@ -23,6 +23,8 @@
 
 ### [\[DEMO\] Retrospective + Demo](Senior-Project-PPT)
 
+[Final Report](TGS-Final-Report)
+
 [\[DEMO\] NCWIT TGS Presentation](NCWIT-TGS-PPT)
 
 [\[DESIGN\] Update Help Pages](Update-Help-Pages)
