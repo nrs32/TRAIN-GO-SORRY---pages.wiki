@@ -1,5 +1,7 @@
 # [Home](Home)
 # 2023
+[\[DESIGN\] Mobile Wireframes](Mobile-Wireframes)
+
 [Upgrade 16, Drag and Drop & Misc Improvements](Upgrade-16,-Drag-and-Drop-&-Misc-Improvements)
 
 [First Page Of Google!](First-Page)
