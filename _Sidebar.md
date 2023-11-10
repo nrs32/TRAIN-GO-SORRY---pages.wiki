@@ -1,6 +1,6 @@
 # [Home](Home)
 # 2023
-[\[DESIGN\] Mobile Wireframes](Mobile-Wireframes)
+#### [\[DESIGN\] Mobile Wireframes](Mobile-Wireframes)
 
 [Upgrade 16, Drag and Drop & Misc Improvements](Upgrade-16,-Drag-and-Drop-&-Misc-Improvements)
 
@@ -15,7 +15,7 @@
 # 2022
 [Definition Fix](Definition-Fix)
 
-[\[DESIGN\] Dark Mode](Dark-Mode)
+#### [\[DESIGN\] Dark Mode](Dark-Mode)
 
 [Spacing Controls](Spacing-Controls)
 
