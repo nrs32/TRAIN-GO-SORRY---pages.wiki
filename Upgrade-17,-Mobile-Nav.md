@@ -11,5 +11,6 @@
 - Some mnemonic updates
 
 _Left is now, right is before:_
+
 <img width="670" alt="newHeaderPt2" src="https://github.com/nrs32/TRAIN-GO-SORRY---pages/assets/38587739/eee64fab-3d77-4459-a60d-ee8c97ee4674">
 <img width="878" alt="newHeaderPt3" src="https://github.com/nrs32/TRAIN-GO-SORRY---pages/assets/38587739/6c71fa3f-c049-4a8b-af0f-0d10261b70e4">
