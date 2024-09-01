@@ -1,5 +1,7 @@
 # [Home](Home)
 # 2024
+[Mobile Search Dictionary](Mobile-Search-Dictionary)
+
 [Mobile Splash Page and Settings/Profile](Mobile-Splash-Page-and-Settings-Profile)
 
 [Upgrade 17, Mobile Nav](Upgrade-17,-Mobile-Nav)
