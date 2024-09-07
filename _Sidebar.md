@@ -1,5 +1,7 @@
 # [Home](Home)
 # 2024
+[Mobile Create List](Mobile-Create-List)
+
 [Mobile Search Dictionary](Mobile-Search-Dictionary)
 
 [Mobile Splash Page and Settings/Profile](Mobile-Splash-Page-and-Settings-Profile)
