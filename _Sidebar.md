@@ -1,5 +1,7 @@
 # [Home](Home)
 # 2024
+[First Page Of Google](First-Page-Of-Google)
+
 [Mobile Create List](Mobile-Create-List)
 
 [Mobile Search Dictionary](Mobile-Search-Dictionary)
