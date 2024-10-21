@@ -1,17 +1,17 @@
 # Mobile View Lists
 October 2024
 
-Bug Fixes
+**Bug Fixes**
 - Video autoplay fix: when on some mobile devices, videos did not play inline and users had to close out of the video in order to see the rest of the page content. This is now disabled and the video always plays inline.
 - Splash page text fixes: on some mobile devices, text was spilling onto more than one line where it shouldn't. This is now resolved.
 
-New Features
+**New Features**
 - Creating an account now creates default lists for letters and numbers
 - Autoscroll functionality now exists for drag and drop so that the page moves up and down when reaching the end of the scrollable area and dragging a folder or list
 - A new user's dark mode is set based on the device preference of the device used to create the account.
 - Entering the create list page goes directly to the review screen when editing a list on mobile so that user sees their current list of words when they first choose to edit a list.
 
-View List Mobile
+**View List Mobile**
 - Created a view list mobile fab button to handle import, create folder, and create list functionality.
 - Rewrote folder and list layout to use flex-layout for better responsiveness
 - Ensured there is room at the bottom of the page so the fab does not hide list buttons.
