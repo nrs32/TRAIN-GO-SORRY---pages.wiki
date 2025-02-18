@@ -1,5 +1,7 @@
 # [Home](Home)
 # 2024
+[Mobile Study Page](Mobile-Study-Page)
+
 [Mobile View Lists](Mobile-View-Lists)
 
 [Mobile Create List](Mobile-Create-List)
