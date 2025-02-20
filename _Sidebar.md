@@ -1,15 +1,15 @@
 # [Home](Home)
 # 2025
-[Mobile Study Page](Mobile-Study-Page)
+[\[DESIGN\] Mobile Study Page](Mobile-Study-Page)
 
 # 2024
-[Mobile View Lists](Mobile-View-Lists)
+[\[DESIGN\] Mobile View Lists](Mobile-View-Lists)
 
-[Mobile Create List](Mobile-Create-List)
+[\[DESIGN\] Mobile Create List](Mobile-Create-List)
 
-[Mobile Search Dictionary](Mobile-Search-Dictionary)
+[\[DESIGN\] Mobile Search Dictionary](Mobile-Search-Dictionary)
 
-[Mobile Splash Page and Settings/Profile](Mobile-Splash-Page-and-Settings-Profile)
+[\[DESIGN\] Mobile Splash Page and Settings/Profile](Mobile-Splash-Page-and-Settings-Profile)
 
 [Upgrade 17, Mobile Nav](Upgrade-17,-Mobile-Nav)
 
