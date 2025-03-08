@@ -1,7 +1,10 @@
 # Mobile Help Pages
 March 2025
 
-Update the help pages and let them reflect screen sizes accurately.
+- update the help pages and let them reflect screen sizes accurately.
+- show info about using the help page after creating an account.
+
+![image](https://github.com/user-attachments/assets/1fd5c3e2-6e6b-4363-ae91-eb5e20d598cd)
 
 ## Laptop
 ![app-header](https://github.com/user-attachments/assets/6e102003-cbdc-48a4-8b2c-12560c05c4e1)
