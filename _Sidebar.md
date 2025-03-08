@@ -1,6 +1,6 @@
 # [Home](Home)
 # 2025
-[\[DESIGN\] Help Pages](Help-Pages)
+[\[DESIGN\] Mobile Help Pages](Mobile-Help-Pages)
 
 [\[DESIGN\] Mobile Study Page](Mobile-Study-Page)
 
