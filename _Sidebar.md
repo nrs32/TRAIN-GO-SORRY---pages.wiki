@@ -1,5 +1,7 @@
 # [Home](Home)
 # 2025
+#### [Mobile Release!](Mobile-Release!)
+
 [\[DESIGN\] Mobile Help Pages](Mobile-Help-Pages)
 
 [\[DESIGN\] Mobile Study Page](Mobile-Study-Page)
