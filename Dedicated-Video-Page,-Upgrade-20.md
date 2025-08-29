@@ -1,6 +1,8 @@
 # Dedicated Video Page, Upgrade 20
 ## June & August 2025
 
+Highlights are upgrading from Angular 17 to 20 (wow, that was a lot!), and adding a dedicated video page for signs, which I hope improves TGS SEO.
+
 ### Technical
 - Upgraded **Ionic to version 8**, and adjusted theming and dark mode for new requirements.
 - Removed Cordova in favor of Capacitor; removed Protractor
