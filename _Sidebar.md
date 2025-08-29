@@ -1,5 +1,7 @@
 # [Home](Home)
 # 2025
+[Dedicated Video Page, Upgrade 20](Dedicated-Video-Page-Upgrade-20)
+
 #### [Mobile Release!](Mobile-Release!)
 
 [\[DESIGN\] Mobile Help Pages](Mobile-Help-Pages)
