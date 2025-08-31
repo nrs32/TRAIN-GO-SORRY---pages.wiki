@@ -12,7 +12,7 @@ Highlights are upgrading from Angular 17 to 20 (wow, that was a lot!), and addin
   - Resolved 2 critical, 13 high, 21 moderate, and 20 low vulnerabilities. There are currently **0 vulnerabilities** in the app. 
 - Updated browserlistrc support
 - Upgraded to Angular’s new control-flow syntax (`*ngIf` → `@if`).
-- Made all components `standalone: false`for now
+- Made all components `standalone: false` for now
 - Updated FontAwesome icon styling to address pkg updates
 - Implemented Firebase updates such as using `provideAuth` instead of `getAuth` and wrapping `docData` in `runInInjectionContext`
 - `"skipLibCheck": true` is a temporary fix to hide an [ionic issue](https://github.com/ionic-team/ionic-framework/issues/30650). It will be reverted once the issue is resolved.
