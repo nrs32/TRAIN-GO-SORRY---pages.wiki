@@ -21,8 +21,7 @@ Highlights are upgrading from Angular 17 to 20 (wow, that was a lot!), and addin
 - Created a dedicated video page to display ASL signs and no other content
 - Updated existing sign links to direct to the dedicated video page
 
-https://github.com/user-attachments/assets/7426c3d5-0ec1-453e-ac3d-f625ab9903be
-
+https://github.com/user-attachments/assets/373f4d6e-0386-429d-baee-e7b912e98ff8
 
 - Added Mnemonics and other notes like LEXICALIZED or INITIALIZED to 14 signs. 
 - Added thumbnails for all ASL videos [primarily for SEO]
